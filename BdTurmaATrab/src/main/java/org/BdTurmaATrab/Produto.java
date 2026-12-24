@@ -21,7 +21,7 @@ public class Produto {
 	@ManyToOne
 	@JoinColumn(name = "venda", nullable = false)
 	@ForeignKey(name = "venda_fk")
-	private Venda venda = new Venda();
+	private Venda venda;
 	
 	public Produto() {}
 
