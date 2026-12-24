@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# Java
+*.class
+*.log
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Visual Studio Code
+.vscode/
+
+# Variáveis de ambiente
+.env
